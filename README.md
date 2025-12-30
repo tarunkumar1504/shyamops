@@ -1,3 +1,10 @@
+## Important  Links :
+ **LinkedIn Post**
+: [View Post ](https://www.linkedin.com/posts/tarunkumar152006_buildwithkiroathackxios2k25-shyamops-hackxios2k25-activity-7411801579684716545-8aqs?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEl5MVUBwYFMhiDhjUCyzi1OlXtIYGxB13Q)
+
+**Documentation** : [View Documentation](https://drive.google.com/file/d/1Mphjwb5204iYCKGkUWbVw1B_D2qYpzMo/view?usp=drive_link)
+
+-------------
 # ShyamOps Internal Operations Platform
 
 A centralized internal operations platform designed to standardize and streamline internal operational requests in startups and mid-sized organizations.
